@@ -1,0 +1,23 @@
+{
+ "L": 50,
+ "median": 19.0,
+ "p95": 28.0,
+ "max": 298,
+ "events": 29,
+ "distinct_seqs": 7988,
+ "anomalies": 4392,
+ "test_seen": 21642,
+ "test_unseen": 858,
+ "unseen_anomalies": 167,
+ "test_anomalies": 659,
+ "params": 21553,
+ "best_epoch": 9,
+ "epochs_run": 10,
+ "threshold": 0.9891196489334106,
+ "thr_counts": 0.9537957906723022,
+ "best_C": 10,
+ "val_ap_counts": 0.9792793185446076,
+ "val_ap_lstm": 0.9929895797352714,
+ "missed": 14,
+ "missed_unseen": 9
+}
