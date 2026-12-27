@@ -1,0 +1,6 @@
+data/
+src_nb/
+run_nb.sh
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
