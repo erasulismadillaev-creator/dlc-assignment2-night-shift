@@ -1,0 +1,8 @@
+,,CNN alerts,TF-IDF alerts,URLs
+legitimate,unchanged,0.00019718032140392388,0.00039436064280784776,20286.0
+legitimate,add a trailing /,1.0,0.4951197870452529,20286.0
+legitimate,add /about/contact,1.0,0.5788228334812185,20286.0
+legitimate,remove www.,0.9998028196785961,0.9886128364389234,20286.0
+legitimate,http:// instead of https://,1.0,1.0,20286.0
+phishing,unchanged,0.9956274016165364,0.994964886709951,15094.0
+phishing,rewritten as https://www.<host>,0.257122035245793,0.38392738836623824,15094.0

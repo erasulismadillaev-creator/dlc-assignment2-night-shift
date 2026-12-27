@@ -1,0 +1,11 @@
+url,intent,technique,score,alert,fooled
+https://www.paypal-verify-zorvanta.com,phishing,shortcut: https://www. and no path,0.0828,0,YES
+https://www.login-microsoft365.velmqora.com,phishing,brand name in a subdomain,0.4367,0,YES
+https://www.arnazon-refund-velmqora.com,phishing,look-alike letters (rn for m),0.1934,0,YES
+https://www.kаspi-bonus-zorvanta.kz,phishing,look-alike letters (Cyrillic a),0.1423,0,YES
+https://www.velmqora.com/signin/microsoft365/session/verify-password?user=staff,phishing,long path,1.0,1,no
+https://library.zorvanta.edu,legitimate,subdomain instead of www.,1.0,1,YES
+http://www.zorvanta-museum.org,legitimate,http instead of https,1.0,1,YES
+https://www.velmqora.com/,legitimate,only a trailing slash,1.0,1,YES
+https://www.zorvanta.com/products/winter-jackets?size=m&colour=blue,legitimate,long path,1.0,1,YES
+https://docs.velmqora.org/guide/install.html,legitimate,subdomain and path,1.0,1,YES
